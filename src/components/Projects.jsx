@@ -34,6 +34,7 @@ const Projects = () => {
             ],
             tech: ["Python", "Pandas", "NumPy", "Scikit-learn", "Machine Learning", "EDA", "Data Visualization"],
             github: "https://github.com/Aditya0113/Intelligent-Churn-Prediction",
+            demo: "https://intelligent-churn-prediction-0213.streamlit.app/",
             icon: <ShieldAlert size={24} />,
             themeColor: "#C56CEF",
             image: "/churn-prediction.jpg"
