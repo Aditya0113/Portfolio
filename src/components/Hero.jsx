@@ -33,7 +33,7 @@ const Hero = () => {
                             perspective={1000} 
                             scale={1.03} 
                             transitionSpeed={2000}
-                            className="w-64 h-64 sm:w-80 sm:h-80 lg:w-[420px] lg:h-[460px] relative pointer-events-auto cursor-pointer group"
+                            className="w-64 h-64 sm:w-80 sm:h-80 lg:w-[26.25rem] lg:h-[28.75rem] relative pointer-events-auto cursor-pointer group"
                         >
                             {/* Frame overlay/glow */}
                             <div className="absolute -inset-1 bg-gradient-to-tr from-[#00bfff] to-[#C56CEF] rounded-[2rem] blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-700 pointer-events-none"></div>
@@ -76,7 +76,7 @@ const Hero = () => {
                             transition={{ delay: 0.6, duration: 0.8 }}
                             className="text-xl md:text-2xl text-white font-bold tracking-wide"
                         >
-                            Data Analyst | Business Intelligence | AI & ML Enthusiast
+                            Data Analyst | Data Science | Business Intelligence | AI & ML Enthusiast
                         </motion.h2>
                     </div>
 

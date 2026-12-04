@@ -31,11 +31,15 @@ const Contact = () => {
                     form.current.reset();
                 },
                 (error) => {
+                    const errorDetail = error?.text || error?.message || '';
+                    const isReconnectError = errorDetail.toLowerCase().includes('invalid grant') || errorDetail.toLowerCase().includes('reconnect');
                     setStatus({
                         type: 'error',
-                        message: 'Failed to transmit message. Please try again later.',
+                        message: isReconnectError
+                            ? 'Email service needs reconnection. Please email directly at kumarm8445@gmail.com.'
+                            : 'Failed to transmit message. Please try again or email kumarm8445@gmail.com.',
                     });
-                    console.error('FAILED...', error.text);
+                    console.error('FAILED...', errorDetail || error);
                 }
             )
             .finally(() => {
@@ -160,11 +164,21 @@ const Contact = () => {
                                 <motion.div
                                     initial={{ opacity: 0, height: 0, y: -10 }}
                                     animate={{ opacity: 1, height: 'auto', y: 0 }}
-                                    className={`p-4 rounded-xl flex items-center gap-3 backdrop-blur-md ${status.type === 'success' ? 'bg-[#27C93F]/10 text-[#27C93F] border border-[#27C93F]/20' : 'bg-[#FF5F56]/10 text-[#FF5F56] border border-[#FF5F56]/20'
+                                    className={`p-4 rounded-xl flex items-center justify-between gap-3 backdrop-blur-md ${status.type === 'success' ? 'bg-[#27C93F]/10 text-[#27C93F] border border-[#27C93F]/20' : 'bg-[#FF5F56]/10 text-[#FF5F56] border border-[#FF5F56]/20'
                                         }`}
                                 >
-                                    {status.type === 'success' ? <CheckCircle size={20} /> : <AlertCircle size={20} />}
-                                    <p className="text-sm font-medium tracking-wide">{status.message}</p>
+                                    <div className="flex items-center gap-3">
+                                        {status.type === 'success' ? <CheckCircle size={20} className="shrink-0" /> : <AlertCircle size={20} className="shrink-0" />}
+                                        <p className="text-sm font-medium tracking-wide">{status.message}</p>
+                                    </div>
+                                    {status.type === 'error' && (
+                                        <a
+                                            href="mailto:kumarm8445@gmail.com"
+                                            className="text-xs font-mono uppercase tracking-wider px-3 py-1.5 rounded-lg bg-[#FF5F56]/20 hover:bg-[#FF5F56]/30 text-white shrink-0 transition-colors"
+                                        >
+                                            Email Direct
+                                        </a>
+                                    )}
                                 </motion.div>
                             )}
 
