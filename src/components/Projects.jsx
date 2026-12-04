@@ -238,21 +238,6 @@ const Projects = () => {
             image: "/ecommerce-excel.jpg"
         },
         {
-            title: "Sales Data Analysis in Python",
-            subtitle: "SQLite Aggregation & Revenue Visualization",
-            description: "Python and SQLite analytics workflow creating and querying a structured product sales database to aggregate quantities sold and total revenue by product with visual charts.",
-            features: [
-                "Programmatic SQLite database creation and SQL aggregation via Python",
-                "Pandas DataFrame transformation for product-level revenue summaries",
-                "Matplotlib bar chart highlighting top revenue-generating products"
-            ],
-            tech: ["Python", "SQLite", "Pandas", "Matplotlib", "SQL"],
-            github: "https://github.com/Aditya0113/Sales-Data-Analysis-Python",
-            icon: <LineChart size={24} />,
-            themeColor: "#00bfff",
-            image: "/sales-python.png"
-        },
-        {
             title: "Titanic Exploratory Data Analysis",
             subtitle: "Statistical Survival & Correlation Study",
             description: "In-depth univariate, bivariate, and correlation analysis of the Titanic passenger dataset in Python to uncover survival disparities across gender, passenger class, age, and ticket fare.",
@@ -266,36 +251,6 @@ const Projects = () => {
             icon: <BarChart size={24} />,
             themeColor: "#C56CEF",
             image: "/titanic-eda.png"
-        },
-        {
-            title: "Decision Tree Classifier",
-            subtitle: "Supervised Classification & Tree Modeling",
-            description: "Machine learning classification workflow implementing and visualizing a Decision Tree Classifier in Python to model interpretable decision boundaries and hierarchical feature splits.",
-            features: [
-                "Trained interpretable Decision Tree classification pipeline with Scikit-learn",
-                "Visualized hierarchical node splits, thresholds, and leaf predictions",
-                "Evaluated classification behavior and decision path interpretability"
-            ],
-            tech: ["Python", "Scikit-Learn", "Decision Trees", "Matplotlib"],
-            github: "https://github.com/Aditya0113/Decision-Tree-Classifier",
-            icon: <GitBranch size={24} />,
-            themeColor: "#27C93F",
-            image: "/decision-tree.png"
-        },
-        {
-            title: "Visualizing Population Data",
-            subtitle: "Global Demographic Distribution Charts",
-            description: "Python data visualization project exploring global demographic datasets through distribution histograms and ranked country bar charts to highlight population concentration.",
-            features: [
-                "Population distribution histogram revealing demographic skewness",
-                "Top 10 most populous countries comparative bar chart",
-                "Clean, presentation-ready Matplotlib visual styling"
-            ],
-            tech: ["Python", "Pandas", "Matplotlib", "Data Visualization"],
-            github: "https://github.com/Aditya0113/Visualizing-Population-Data",
-            icon: <Users size={24} />,
-            themeColor: "#FF5F56",
-            image: "/population-viz.png"
         },
         {
             title: "Netflix Data Cleaning Pipeline",
@@ -375,13 +330,13 @@ const Projects = () => {
                             >
                                 {/* Glowing Base Aura */}
                                 <div className="absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-700 pointer-events-none" style={{ background: `radial-gradient(circle at center, ${project.themeColor}, transparent 80%)` }}></div>
-                                
+
                                 {/* Project Thumbnail Image */}
                                 <div className="w-full h-52 relative overflow-hidden shrink-0 border-b border-white/5">
                                     <div className="absolute inset-0 bg-[#0B0C10] animate-pulse"></div>
-                                    <img 
-                                        src={project.image} 
-                                        alt={project.title} 
+                                    <img
+                                        src={project.image}
+                                        alt={project.title}
                                         className="w-full h-full object-cover group-hover:opacity-100 group-hover:scale-110 transition-all duration-700 z-10 relative"
                                     />
                                     {/* Gradient overlay to smoothly blend image into the card body */}
@@ -392,7 +347,7 @@ const Projects = () => {
                                     {/* Header Section */}
                                     <div className="flex justify-between items-start mb-6 gap-4">
                                         <div className="flex items-start gap-5">
-                                            <div 
+                                            <div
                                                 className="w-14 h-14 rounded-2xl flex items-center justify-center shrink-0 border border-white/10 shadow-[0_4px_20px_rgba(0,0,0,0.3)] group-hover:scale-110 transition-transform duration-500"
                                                 style={{ backgroundColor: `${project.themeColor}15`, color: project.themeColor, boxShadow: `0 0 15px ${project.themeColor}30` }}
                                             >
